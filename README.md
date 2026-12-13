@@ -1,49 +1,36 @@
-# Portfolio (React + Vite)
+# Ravi Teja | Portfolio
 
-## Run it on your computer
+My personal portfolio site, built with React and Vite. It covers who I am, what I build, and how to get in touch.
 
-You need [Node.js](https://nodejs.org) (version 18 or newer).
+**Live site:** https://ravitejam9602.github.io/ravi-teja-portfolio/
 
+## Features
+- Responsive design for desktop and mobile
+- Animated hero with rotating roles
+- About, services, tech stack and work sections
+- Working contact form powered by Formspree
+
+## Tech stack
+React, Vite, JavaScript, CSS, Formspree, GitHub Pages
+
+## Run locally
 ```bash
-npm install     # first time only
-npm run dev     # opens at http://localhost:5173
+git clone https://github.com/RaviTejaM9602/ravi-teja-portfolio.git
+cd ravi-teja-portfolio
+npm install
+npm run dev
 ```
+Then open http://localhost:5173
 
-## Make it yours
+## Customize
+All content lives in `src/data.js`. Edit your name, intro, skills and projects there. Put your photo and resume in the `public` folder.
 
-Almost everything is in **`src/data.js`**: your name, links, intro, projects, services, tech stack and contact details.
-
-- **Photo:** put `photo.png` in `public/` and set `photo: "/photo.png"` in `data.js`.
-- **Resume:** put `resume.pdf` in `public/`.
-- **Project screenshots:** put them in `public/projects/` and set `image: "/projects/name.png"`.
-- **Contact form:** create a free form at [formspree.io](https://formspree.io), then paste its ID into `formspreeId`. Without it, the form opens the visitor's email app.
-- **Colours and fonts:** change the variables at the top of `src/index.css` (`--accent-1`, `--accent-2`, and so on).
-
-## Project structure
-
+## Deploy
+```bash
+npm run deploy
 ```
-src/
-  data.js            ← all your content
-  index.css          ← all styles
-  App.jsx            ← puts the sections in order
-  components/
-    Header.jsx       nav bar, scroll progress, mobile menu
-    Hero.jsx         intro + typing effect + photo
-    About.jsx
-    Work.jsx         project cards with filter buttons
-    Services.jsx
-    Stack.jsx        tabbed tech stack
-    Contact.jsx      form + email copy button
-    Footer.jsx
-    Reveal.jsx       fade-in-on-scroll wrapper
-    SectionHead.jsx  section titles
-    Socials.jsx, Icons.jsx
-```
+This builds the site and publishes it to GitHub Pages.
 
-## Put it online (free)
-
-1. Push this folder to a GitHub repository.
-2. Go to [vercel.com](https://vercel.com), click **Add New → Project**, and import the repository.
-3. Vercel detects Vite automatically. Click **Deploy**.
-
-To build it yourself: `npm run build` creates a `dist/` folder you can host anywhere.
+## Contact
+- GitHub: [RaviTejaM9602](https://github.com/RaviTejaM9602)
+- LinkedIn: add your profile link
