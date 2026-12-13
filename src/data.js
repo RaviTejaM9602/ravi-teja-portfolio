@@ -8,16 +8,14 @@ export const profile = {
   domain: "Raviteja",
   email: "Kannaravi183@gmail.com",
   github: "https://github.com/RaviTejaM9602",
-  linkedin: "https://linkedin.com/in/your-profile",
-  resume: "/resume.pdf",         // put resume.pdf in the /public folder
-  photo: "",                     // e.g. "/photo.png" in /public; empty shows initials
-  status: "Open to new projects & roles",
-  location: "Based in YOUR CITY (timezone) and flexible with hours",
+  linkedin: "https://www.linkedin.com/in/ravi-teja-666623309/",
+  resume: import.meta.env.BASE_URL + "Ravi_Teja_Mekala_CV.docx",
+  photo: import.meta.env.BASE_URL + "profile.jpeg",
+  location: "Based in Rugby, UK (GMT). Happy to work across time zones with remote or hybrid teams.",
   intro:
-    "Write one or two sentences about what you do and who you help. Keep it specific: the kind of products you build, the tools you love, and what makes your work different.",
-  // Contact form: create a free form at formspree.io and paste its ID here.
-  // Leave empty to open the visitor's email app instead.
-  formspreeId: "",
+    `I'm a frontend developer who builds fast, 
+     clean web apps with React and TypeScript. I'm now bringing AI into that work, connecting apps to LLMs through REST APIs to turn ideas into smart, usable products.`,
+  formspreeId: "mnpvddab",
 };
 
 // Words that cycle in the hero headline
@@ -27,29 +25,26 @@ export const roles = ["Frontend Developer", "Aspiring AI Engineer", "Problem Sol
 export const heroChips = [
   { icon: "⚛️", label: "React", style: { top: "4%", left: "12%" } },
   { icon: "🟦", label: "TypeScript", style: { top: "10%", right: 0 } },
-  { icon: "🐍", label: "Python", style: { top: "40%", left: "-4%" } },
-  { icon: "⚡", label: "FastAPI", style: { top: "46%", right: "-6%" } },
+  { icon: "🐍", label: "Javascript", style: { top: "40%", left: "-4%" } },
+  { icon: "⚡", label: "RestAPI", style: { top: "46%", right: "-6%" } },
   { icon: "🐘", label: "PostgreSQL", style: { bottom: "12%", left: "2%" } },
   { icon: "✨", label: "LLMs", style: { bottom: "4%", right: "10%" } },
 ];
 
 export const about = {
-  headline: "A short, punchy headline about you",
-  subtitle: "One sentence that sums up how you work and what you care about.",
+  headline: "I build web apps people enjoy using",
+  subtitle: "I care about clean code, fast interfaces and products that solve real problems.",
   story:
-    "A few sentences of your story: where you started, what you've shipped, and what you're focused on now. Mention real results where you can (users, speed, revenue, clients).",
-  tags: ["React", "Node.js", "Python", "SQL", "AI"],
+    "I started out building websites with HTML, CSS and JavaScript, and fell in love with turning designs into smooth, working products. Since then I've built React apps with Node.js and SQL backends, focused on speed and good user experience. Now I'm adding AI to my toolkit, connecting apps to LLMs to build smarter features.",
+  tags: ["React", "TypeScript", "JavaScript", "Node.js", "SQL", "REST APIs", "LLMs"],
   cards: [
-    { icon: "🧱", title: "Strength one", text: "What you're great at, in one or two lines." },
-    { icon: "🤖", title: "Strength two", text: "A second area of skill or focus." },
-    { icon: "🚀", title: "How you work", text: "Your approach: speed, quality, communication." },
-    { icon: "📚", title: "Currently learning", text: "What you're levelling up on right now." },
+    { icon: "🧱", title: "Frontend craft", text: "Responsive, accessible React interfaces that look sharp and load fast." },
+    { icon: "🤖", title: "AI-powered features", text: "Bringing LLMs into real products through clean API integrations." },
+    { icon: "🚀", title: "How I work", text: "Ship early, iterate quickly and keep everyone in the loop." },
+    { icon: "📚", title: "Currently learning", text: "AI engineering: prompt design, RAG and building with LLM APIs." },
   ],
 };
 
-// category: "web" or "ai" (add more and they'll appear as filter buttons)
-// image: path in /public, e.g. "/projects/store.png". Empty shows the emoji.
-// live: true shows a "Live" badge, false shows "Demo"
 export const projects = [
   { title: "Project One", subtitle: "E-commerce store", category: "web", live: true, image: "", emoji: "🛍️",
     desc: "Problem it solved → what you built → the result it achieved.", metric: "Load time: ~1.5s", url: "#" },
