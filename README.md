@@ -33,4 +33,4 @@ This builds the site and publishes it to GitHub Pages.
 
 ## Contact
 - GitHub: [RaviTejaM9602](https://github.com/RaviTejaM9602)
-- LinkedIn: add your profile link
+- LinkedIn: (https://www.linkedin.com/in/ravi-teja-666623309/)
